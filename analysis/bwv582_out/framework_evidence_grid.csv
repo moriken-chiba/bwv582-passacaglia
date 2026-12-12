@@ -1,0 +1,568 @@
+features,k0,ab,model,lbf_vs_free,rank
+all texture,0.1,0.5,no blocks,-31.968718245602133,14.0
+all texture,0.1,0.5,"golden, 13/21 only",-40.18185865463505,18.0
+all texture,0.1,0.5,"golden, 13th statement (V12) only",-40.408716748772804,19.0
+all texture,0.1,0.5,Alain: 7 groups of 3,-52.89290056214139,21.0
+all texture,0.1,0.5,"golden, 8 and 13",-32.6179414167334,15.0
+all texture,0.1,0.5,"golden, nested (3,5,8,13,16,18)",-17.64454662761642,4.0
+all texture,0.1,0.5,halves/thirds,-28.761252665810332,10.0
+all texture,0.1,0.5,"simple ratios, nested",-20.056146836729567,5.0
+all texture,0.1,0.5,groups of five,-23.465633757379265,7.0
+all texture,0.1,0.5,regular groups (2-5),-24.850983800235554,9.0
+all texture,0.1,0.5,mirror-symmetric,-1.4591517262010427,2.0
+all texture,0.1,0.5,Wolff 1969 (2-3-4-2-4-3-2),-45.40977176823293,20.0
+all texture,0.1,0.5,Vogelsaenger 1972 (2-3-3-4-3-3-2),-33.71276882619446,16.0
+all texture,0.1,0.5,Stockmeier 1986 (13 groups),-2.6029866619051347,3.0
+all texture,0.1,0.5,Radulescu 1980 (6 sections),-24.776416081163916,8.0
+all texture,0.1,0.5,Williams 1996 (V12 / intermezzo / last two),-29.6732236280734,12.0
+all texture,0.1,0.5,theme placement,-29.322834640165382,11.0
+all texture,0.1,0.5,"theme placement, all cuts",-30.213170409832514,13.0
+all texture,0.1,0.5,free segmentation,0.0,1.0
+all texture,0.1,0.5,linear growth,-34.812762667401216,17.0
+all texture,0.1,0.5,theme placement + trend,-22.80492602603877,6.0
+all texture,0.1,1.0,no blocks,-23.957890492119674,14.0
+all texture,0.1,1.0,"golden, 13/21 only",-32.207479384324955,18.0
+all texture,0.1,1.0,"golden, 13th statement (V12) only",-32.434384846979896,19.0
+all texture,0.1,1.0,Alain: 7 groups of 3,-46.20799337124666,21.0
+all texture,0.1,1.0,"golden, 8 and 13",-24.76408076965373,15.0
+all texture,0.1,1.0,"golden, nested (3,5,8,13,16,18)",-11.710032983807935,4.0
+all texture,0.1,1.0,halves/thirds,-21.028243389007827,10.0
+all texture,0.1,1.0,"simple ratios, nested",-13.530059935915574,5.0
+all texture,0.1,1.0,groups of five,-16.681046707754746,7.0
+all texture,0.1,1.0,regular groups (2-5),-18.06671766706603,8.0
+all texture,0.1,1.0,mirror-symmetric,-0.012003294428012623,2.0
+all texture,0.1,1.0,Wolff 1969 (2-3-4-2-4-3-2),-38.89629554525126,20.0
+all texture,0.1,1.0,Vogelsaenger 1972 (2-3-3-4-3-3-2),-28.131508965760844,17.0
+all texture,0.1,1.0,Stockmeier 1986 (13 groups),-6.811934434536681,3.0
+all texture,0.1,1.0,Radulescu 1980 (6 sections),-19.08688865234464,9.0
+all texture,0.1,1.0,Williams 1996 (V12 / intermezzo / last two),-22.604659325440394,12.0
+all texture,0.1,1.0,theme placement,-21.94817591779608,11.0
+all texture,0.1,1.0,"theme placement, all cuts",-23.2780728289826,13.0
+all texture,0.1,1.0,free segmentation,0.0,1.0
+all texture,0.1,1.0,linear growth,-26.9420992158434,16.0
+all texture,0.1,1.0,theme placement + trend,-15.852209045977816,6.0
+all texture,0.1,2.0,no blocks,-16.5455997360651,12.0
+all texture,0.1,2.0,"golden, 13/21 only",-24.857986452378952,18.0
+all texture,0.1,2.0,"golden, 13th statement (V12) only",-25.084954248370707,19.0
+all texture,0.1,2.0,Alain: 7 groups of 3,-40.8781546721907,21.0
+all texture,0.1,2.0,"golden, 8 and 13",-17.616008273184377,15.0
+all texture,0.1,2.0,"golden, nested (3,5,8,13,16,18)",-7.385279364110403,3.0
+all texture,0.1,2.0,halves/thirds,-14.073747801301778,8.0
+all texture,0.1,2.0,"simple ratios, nested",-8.448038829379215,4.0
+all texture,0.1,2.0,groups of five,-11.21176637134161,6.0
+all texture,0.1,2.0,regular groups (2-5),-12.59761301328274,7.0
+all texture,0.1,2.0,mirror-symmetric,0.4188928178049025,1.0
+all texture,0.1,2.0,Wolff 1969 (2-3-4-2-4-3-2),-33.85921568214894,20.0
+all texture,0.1,2.0,Vogelsaenger 1972 (2-3-3-4-3-3-2),-24.407516260071304,17.0
+all texture,0.1,2.0,Stockmeier 1986 (13 groups),-14.682821252832184,9.0
+all texture,0.1,2.0,Radulescu 1980 (6 sections),-15.22959988442824,10.0
+all texture,0.1,2.0,Williams 1996 (V12 / intermezzo / last two),-16.686037321623274,13.0
+all texture,0.1,2.0,theme placement,-15.538642423294021,11.0
+all texture,0.1,2.0,"theme placement, all cuts",-17.542831735514568,14.0
+all texture,0.1,2.0,free segmentation,0.0,2.0
+all texture,0.1,2.0,linear growth,-19.76648409697657,16.0
+all texture,0.1,2.0,theme placement + trend,-10.014216523925398,5.0
+all texture,1.0,0.5,no blocks,-26.93098663970818,19.0
+all texture,1.0,0.5,"golden, 13/21 only",-27.14320386500458,20.0
+all texture,1.0,0.5,"golden, 13th statement (V12) only",-27.308421936031607,21.0
+all texture,1.0,0.5,Alain: 7 groups of 3,-16.858018674032422,15.0
+all texture,1.0,0.5,"golden, 8 and 13",-20.652379374507206,17.0
+all texture,1.0,0.5,"golden, nested (3,5,8,13,16,18)",-1.5451780060778333,5.0
+all texture,1.0,0.5,halves/thirds,-17.700400148078103,16.0
+all texture,1.0,0.5,"simple ratios, nested",-4.960364804444225,8.0
+all texture,1.0,0.5,groups of five,-3.524774107287385,6.0
+all texture,1.0,0.5,regular groups (2-5),-4.036514002070817,7.0
+all texture,1.0,0.5,mirror-symmetric,-0.04912033351521927,3.0
+all texture,1.0,0.5,Wolff 1969 (2-3-4-2-4-3-2),-11.889210816857343,11.0
+all texture,1.0,0.5,Vogelsaenger 1972 (2-3-3-4-3-3-2),-5.687995242911143,9.0
+all texture,1.0,0.5,Stockmeier 1986 (13 groups),2.3570765904245548,1.0
+all texture,1.0,0.5,Radulescu 1980 (6 sections),-0.9271681281255439,4.0
+all texture,1.0,0.5,Williams 1996 (V12 / intermezzo / last two),-12.288110141686758,12.0
+all texture,1.0,0.5,theme placement,-13.480809601235734,14.0
+all texture,1.0,0.5,"theme placement, all cuts",-13.15251056642279,13.0
+all texture,1.0,0.5,free segmentation,0.0,2.0
+all texture,1.0,0.5,linear growth,-22.78342199221305,18.0
+all texture,1.0,0.5,theme placement + trend,-10.069410384874175,10.0
+all texture,1.0,1.0,no blocks,-25.37107416180868,19.0
+all texture,1.0,1.0,"golden, 13/21 only",-25.614647711611127,20.0
+all texture,1.0,1.0,"golden, 13th statement (V12) only",-25.780122671831947,21.0
+all texture,1.0,1.0,Alain: 7 groups of 3,-15.858230672664348,15.0
+all texture,1.0,1.0,"golden, 8 and 13",-19.218505637537078,17.0
+all texture,1.0,1.0,"golden, nested (3,5,8,13,16,18)",-0.9608722770931308,5.0
+all texture,1.0,1.0,halves/thirds,-16.348402409423272,16.0
+all texture,1.0,1.0,"simple ratios, nested",-4.170841077759064,8.0
+all texture,1.0,1.0,groups of five,-2.7079066626116344,6.0
+all texture,1.0,1.0,regular groups (2-5),-3.368198299039449,7.0
+all texture,1.0,1.0,mirror-symmetric,-0.05545039336064406,3.0
+all texture,1.0,1.0,Wolff 1969 (2-3-4-2-4-3-2),-10.986376256516195,11.0
+all texture,1.0,1.0,Vogelsaenger 1972 (2-3-3-4-3-3-2),-5.06540456564673,9.0
+all texture,1.0,1.0,Stockmeier 1986 (13 groups),2.26909055892051,1.0
+all texture,1.0,1.0,Radulescu 1980 (6 sections),-0.4073209382504501,4.0
+all texture,1.0,1.0,Williams 1996 (V12 / intermezzo / last two),-11.165928680190063,12.0
+all texture,1.0,1.0,theme placement,-12.338309468860245,14.0
+all texture,1.0,1.0,"theme placement, all cuts",-12.044091717822909,13.0
+all texture,1.0,1.0,free segmentation,0.0,2.0
+all texture,1.0,1.0,linear growth,-21.333476843051386,18.0
+all texture,1.0,1.0,theme placement + trend,-9.043413995963903,10.0
+all texture,1.0,2.0,no blocks,-22.96787054643937,19.0
+all texture,1.0,2.0,"golden, 13/21 only",-23.26552211520766,20.0
+all texture,1.0,2.0,"golden, 13th statement (V12) only",-23.431422498897717,21.0
+all texture,1.0,2.0,Alain: 7 groups of 3,-14.377259455430789,16.0
+all texture,1.0,2.0,"golden, 8 and 13",-17.028446648435903,17.0
+all texture,1.0,2.0,"golden, nested (3,5,8,13,16,18)",-0.13048354742892343,5.0
+all texture,1.0,2.0,halves/thirds,-14.291171549594736,15.0
+all texture,1.0,2.0,"simple ratios, nested",-3.0166119069577064,8.0
+all texture,1.0,2.0,groups of five,-1.5137928643897567,6.0
+all texture,1.0,2.0,regular groups (2-5),-2.3670845998962307,7.0
+all texture,1.0,2.0,mirror-symmetric,-0.06660919629570117,4.0
+all texture,1.0,2.0,Wolff 1969 (2-3-4-2-4-3-2),-9.665975601613098,12.0
+all texture,1.0,2.0,Vogelsaenger 1972 (2-3-3-4-3-3-2),-4.1792745265484825,9.0
+all texture,1.0,2.0,Stockmeier 1986 (13 groups),2.05590524257741,1.0
+all texture,1.0,2.0,Radulescu 1980 (6 sections),0.319879851060449,2.0
+all texture,1.0,2.0,Williams 1996 (V12 / intermezzo / last two),-9.483242713435203,11.0
+all texture,1.0,2.0,theme placement,-10.618371250300555,14.0
+all texture,1.0,2.0,"theme placement, all cuts",-10.380904508216872,13.0
+all texture,1.0,2.0,free segmentation,0.0,3.0
+all texture,1.0,2.0,linear growth,-19.11678966608912,18.0
+all texture,1.0,2.0,theme placement + trend,-7.5141561452753365,10.0
+all texture,10.0,0.5,no blocks,-7.583933979517667,21.0
+all texture,10.0,0.5,"golden, 13/21 only",-5.20011386396331,19.0
+all texture,10.0,0.5,"golden, 13th statement (V12) only",-5.202873356797625,20.0
+all texture,10.0,0.5,Alain: 7 groups of 3,-1.3853727932156232,15.0
+all texture,10.0,0.5,"golden, 8 and 13",-2.513062996840489,17.0
+all texture,10.0,0.5,"golden, nested (3,5,8,13,16,18)",1.221902012500351,6.0
+all texture,10.0,0.5,halves/thirds,-1.877343274601742,16.0
+all texture,10.0,0.5,"simple ratios, nested",1.844352448349298,4.0
+all texture,10.0,0.5,groups of five,3.7160140820225536,1.0
+all texture,10.0,0.5,regular groups (2-5),2.6440850175451374,3.0
+all texture,10.0,0.5,mirror-symmetric,0.11529300965136713,9.0
+all texture,10.0,0.5,Wolff 1969 (2-3-4-2-4-3-2),-0.12558835080423592,11.0
+all texture,10.0,0.5,Vogelsaenger 1972 (2-3-3-4-3-3-2),0.8068620837602225,8.0
+all texture,10.0,0.5,Stockmeier 1986 (13 groups),0.8152079331044604,7.0
+all texture,10.0,0.5,Radulescu 1980 (6 sections),2.7890972300201327,2.0
+all texture,10.0,0.5,Williams 1996 (V12 / intermezzo / last two),-1.2098873292368353,14.0
+all texture,10.0,0.5,theme placement,-0.84740408592927,13.0
+all texture,10.0,0.5,"theme placement, all cuts",-0.8183994819840734,12.0
+all texture,10.0,0.5,free segmentation,0.0,10.0
+all texture,10.0,0.5,linear growth,-4.088179146374472,18.0
+all texture,10.0,0.5,theme placement + trend,1.2292788980107616,5.0
+all texture,10.0,1.0,no blocks,-7.515877845270751,21.0
+all texture,10.0,1.0,"golden, 13/21 only",-5.144367305830201,19.0
+all texture,10.0,1.0,"golden, 13th statement (V12) only",-5.147455614934302,20.0
+all texture,10.0,1.0,Alain: 7 groups of 3,-1.362214274376072,15.0
+all texture,10.0,1.0,"golden, 8 and 13",-2.479546938113174,17.0
+all texture,10.0,1.0,"golden, nested (3,5,8,13,16,18)",1.21619257139335,5.0
+all texture,10.0,1.0,halves/thirds,-1.854261197402849,16.0
+all texture,10.0,1.0,"simple ratios, nested",1.8289647309263444,4.0
+all texture,10.0,1.0,groups of five,3.6915852167881553,1.0
+all texture,10.0,1.0,regular groups (2-5),2.624598848463222,3.0
+all texture,10.0,1.0,mirror-symmetric,0.11358488080770712,9.0
+all texture,10.0,1.0,Wolff 1969 (2-3-4-2-4-3-2),-0.11153147515966566,11.0
+all texture,10.0,1.0,Vogelsaenger 1972 (2-3-3-4-3-3-2),0.8112625279910048,8.0
+all texture,10.0,1.0,Stockmeier 1986 (13 groups),0.8167594760228383,7.0
+all texture,10.0,1.0,Radulescu 1980 (6 sections),2.772682866154639,2.0
+all texture,10.0,1.0,Williams 1996 (V12 / intermezzo / last two),-1.1836340684825473,14.0
+all texture,10.0,1.0,theme placement,-0.8377883723379114,13.0
+all texture,10.0,1.0,"theme placement, all cuts",-0.7953282092734071,12.0
+all texture,10.0,1.0,free segmentation,0.0,10.0
+all texture,10.0,1.0,linear growth,-4.048495945478976,18.0
+all texture,10.0,1.0,theme placement + trend,1.2099196922236786,6.0
+all texture,10.0,2.0,no blocks,-7.399532268866011,21.0
+all texture,10.0,2.0,"golden, 13/21 only",-5.049343743353546,19.0
+all texture,10.0,2.0,"golden, 13th statement (V12) only",-5.052996487344956,20.0
+all texture,10.0,2.0,Alain: 7 groups of 3,-1.323204121156948,15.0
+all texture,10.0,2.0,"golden, 8 and 13",-2.422590389588578,17.0
+all texture,10.0,2.0,"golden, nested (3,5,8,13,16,18)",1.2063096387836083,5.0
+all texture,10.0,2.0,halves/thirds,-1.8148996119255116,16.0
+all texture,10.0,2.0,"simple ratios, nested",1.8026776064315015,4.0
+all texture,10.0,2.0,groups of five,3.6497566327671507,1.0
+all texture,10.0,2.0,regular groups (2-5),2.5912780134308946,3.0
+all texture,10.0,2.0,mirror-symmetric,0.1106857183900729,9.0
+all texture,10.0,2.0,Wolff 1969 (2-3-4-2-4-3-2),-0.08811702704758773,11.0
+all texture,10.0,2.0,Vogelsaenger 1972 (2-3-3-4-3-3-2),0.8182461315442708,8.0
+all texture,10.0,2.0,Stockmeier 1986 (13 groups),0.8188802146098908,7.0
+all texture,10.0,2.0,Radulescu 1980 (6 sections),2.744372076965817,2.0
+all texture,10.0,2.0,Williams 1996 (V12 / intermezzo / last two),-1.1392228264515154,14.0
+all texture,10.0,2.0,theme placement,-0.8213957999619481,13.0
+all texture,10.0,2.0,"theme placement, all cuts",-0.7563821970566664,12.0
+all texture,10.0,2.0,free segmentation,0.0,10.0
+all texture,10.0,2.0,linear growth,-3.9810227843889265,18.0
+all texture,10.0,2.0,theme placement + trend,1.1768850554877872,6.0
+manual texture only,0.1,0.5,no blocks,-36.302968826017604,11.0
+manual texture only,0.1,0.5,"golden, 13/21 only",-42.69080686670182,16.0
+manual texture only,0.1,0.5,"golden, 13th statement (V12) only",-41.97849641297836,15.0
+manual texture only,0.1,0.5,Alain: 7 groups of 3,-52.13761928991471,21.0
+manual texture only,0.1,0.5,"golden, 8 and 13",-36.746951980814146,12.0
+manual texture only,0.1,0.5,"golden, nested (3,5,8,13,16,18)",-30.674848404728976,5.0
+manual texture only,0.1,0.5,halves/thirds,-32.19268183462262,6.0
+manual texture only,0.1,0.5,"simple ratios, nested",-30.338253960083023,4.0
+manual texture only,0.1,0.5,groups of five,-33.592686825779225,7.0
+manual texture only,0.1,0.5,regular groups (2-5),-34.975640497500024,9.0
+manual texture only,0.1,0.5,mirror-symmetric,2.4494458208082506,1.0
+manual texture only,0.1,0.5,Wolff 1969 (2-3-4-2-4-3-2),-48.39865579864181,20.0
+manual texture only,0.1,0.5,Vogelsaenger 1972 (2-3-3-4-3-3-2),-45.665023639636445,19.0
+manual texture only,0.1,0.5,Stockmeier 1986 (13 groups),-14.051136653328285,3.0
+manual texture only,0.1,0.5,Radulescu 1980 (6 sections),-37.042146159960026,13.0
+manual texture only,0.1,0.5,Williams 1996 (V12 / intermezzo / last two),-43.06850878342837,17.0
+manual texture only,0.1,0.5,theme placement,-39.573809694021264,14.0
+manual texture only,0.1,0.5,"theme placement, all cuts",-44.41140874485845,18.0
+manual texture only,0.1,0.5,free segmentation,0.0,2.0
+manual texture only,0.1,0.5,linear growth,-35.96337778946992,10.0
+manual texture only,0.1,0.5,theme placement + trend,-34.849514238320495,8.0
+manual texture only,0.1,1.0,no blocks,-28.90949743202816,11.0
+manual texture only,0.1,1.0,"golden, 13/21 only",-35.32359884637532,16.0
+manual texture only,0.1,1.0,"golden, 13th statement (V12) only",-34.617216403404086,15.0
+manual texture only,0.1,1.0,Alain: 7 groups of 3,-45.79391471865546,21.0
+manual texture only,0.1,1.0,"golden, 8 and 13",-29.486425498064534,12.0
+manual texture only,0.1,1.0,"golden, nested (3,5,8,13,16,18)",-24.63233400231036,5.0
+manual texture only,0.1,1.0,halves/thirds,-25.060832847158792,6.0
+manual texture only,0.1,1.0,"simple ratios, nested",-24.000150034829005,4.0
+manual texture only,0.1,1.0,groups of five,-26.98375205134593,7.0
+manual texture only,0.1,1.0,regular groups (2-5),-28.367103810865757,9.0
+manual texture only,0.1,1.0,mirror-symmetric,3.070963744718938,1.0
+manual texture only,0.1,1.0,Wolff 1969 (2-3-4-2-4-3-2),-42.05102332291355,20.0
+manual texture only,0.1,1.0,Vogelsaenger 1972 (2-3-3-4-3-3-2),-39.50763590254459,19.0
+manual texture only,0.1,1.0,Stockmeier 1986 (13 groups),-16.054245561383368,3.0
+manual texture only,0.1,1.0,Radulescu 1980 (6 sections),-31.00903033938937,13.0
+manual texture only,0.1,1.0,Williams 1996 (V12 / intermezzo / last two),-36.06573221587203,17.0
+manual texture only,0.1,1.0,theme placement,-32.34176624535999,14.0
+manual texture only,0.1,1.0,"theme placement, all cuts",-37.464820369290265,18.0
+manual texture only,0.1,1.0,free segmentation,0.0,2.0
+manual texture only,0.1,1.0,linear growth,-28.70593948702529,10.0
+manual texture only,0.1,1.0,theme placement + trend,-27.928246761070994,8.0
+manual texture only,0.1,2.0,no blocks,-21.128206168322805,9.0
+manual texture only,0.1,2.0,"golden, 13/21 only",-27.587552941785702,16.0
+manual texture only,0.1,2.0,"golden, 13th statement (V12) only",-26.891334542676816,15.0
+manual texture only,0.1,2.0,Alain: 7 groups of 3,-39.646948667182215,21.0
+manual texture only,0.1,2.0,"golden, 8 and 13",-21.92816400720025,12.0
+manual texture only,0.1,2.0,"golden, nested (3,5,8,13,16,18)",-18.866609599686853,5.0
+manual texture only,0.1,2.0,halves/thirds,-17.709489137923583,3.0
+manual texture only,0.1,2.0,"simple ratios, nested",-17.81344637837472,4.0
+manual texture only,0.1,2.0,groups of five,-20.4492400445736,7.0
+manual texture only,0.1,2.0,regular groups (2-5),-21.833010491996134,11.0
+manual texture only,0.1,2.0,mirror-symmetric,2.3480242612115205,1.0
+manual texture only,0.1,2.0,Wolff 1969 (2-3-4-2-4-3-2),-35.929314800073996,20.0
+manual texture only,0.1,2.0,Vogelsaenger 1972 (2-3-3-4-3-3-2),-33.66562181355033,19.0
+manual texture only,0.1,2.0,Stockmeier 1986 (13 groups),-19.89562289449708,6.0
+manual texture only,0.1,2.0,Radulescu 1980 (6 sections),-25.341013280620757,14.0
+manual texture only,0.1,2.0,Williams 1996 (V12 / intermezzo / last two),-28.913468690636876,17.0
+manual texture only,0.1,2.0,theme placement,-24.790903527171565,13.0
+manual texture only,0.1,2.0,"theme placement, all cuts",-30.383697679844033,18.0
+manual texture only,0.1,2.0,free segmentation,0.0,2.0
+manual texture only,0.1,2.0,linear growth,-21.154170770042242,10.0
+manual texture only,0.1,2.0,theme placement + trend,-20.876893947162017,8.0
+manual texture only,1.0,0.5,no blocks,-19.310331060895606,20.0
+manual texture only,1.0,0.5,"golden, 13/21 only",-19.676557457928453,21.0
+manual texture only,1.0,0.5,"golden, 13th statement (V12) only",-18.998752850779084,19.0
+manual texture only,1.0,0.5,Alain: 7 groups of 3,-12.231698999164735,13.0
+manual texture only,1.0,0.5,"golden, 8 and 13",-14.585267566989899,16.0
+manual texture only,1.0,0.5,"golden, nested (3,5,8,13,16,18)",-3.5353695449186375,5.0
+manual texture only,1.0,0.5,halves/thirds,-10.967698843209945,12.0
+manual texture only,1.0,0.5,"simple ratios, nested",-5.08280649450154,7.0
+manual texture only,1.0,0.5,groups of five,-4.559986881483553,6.0
+manual texture only,1.0,0.5,regular groups (2-5),-5.299641359165349,8.0
+manual texture only,1.0,0.5,mirror-symmetric,0.46615415054253617,1.0
+manual texture only,1.0,0.5,Wolff 1969 (2-3-4-2-4-3-2),-9.628305899703093,10.0
+manual texture only,1.0,0.5,Vogelsaenger 1972 (2-3-3-4-3-3-2),-8.130526420844205,9.0
+manual texture only,1.0,0.5,Stockmeier 1986 (13 groups),-0.729765060031923,3.0
+manual texture only,1.0,0.5,Radulescu 1980 (6 sections),-3.4271897487695355,4.0
+manual texture only,1.0,0.5,Williams 1996 (V12 / intermezzo / last two),-13.970101885865972,14.0
+manual texture only,1.0,0.5,theme placement,-15.009436837034514,18.0
+manual texture only,1.0,0.5,"theme placement, all cuts",-14.75010206749053,17.0
+manual texture only,1.0,0.5,free segmentation,0.0,2.0
+manual texture only,1.0,0.5,linear growth,-14.04328237987528,15.0
+manual texture only,1.0,0.5,theme placement + trend,-10.449734226707875,11.0
+manual texture only,1.0,1.0,no blocks,-18.24369320491175,20.0
+manual texture only,1.0,1.0,"golden, 13/21 only",-18.632508937951286,21.0
+manual texture only,1.0,1.0,"golden, 13th statement (V12) only",-17.959927488115852,19.0
+manual texture only,1.0,1.0,Alain: 7 groups of 3,-11.588473762262538,13.0
+manual texture only,1.0,1.0,"golden, 8 and 13",-13.624636404421807,16.0
+manual texture only,1.0,1.0,"golden, nested (3,5,8,13,16,18)",-3.10585821762524,5.0
+manual texture only,1.0,1.0,halves/thirds,-10.095805175210103,12.0
+manual texture only,1.0,1.0,"simple ratios, nested",-4.543535827774207,7.0
+manual texture only,1.0,1.0,groups of five,-3.972262195591469,6.0
+manual texture only,1.0,1.0,regular groups (2-5),-4.775212109357341,8.0
+manual texture only,1.0,1.0,mirror-symmetric,0.6320456246786534,1.0
+manual texture only,1.0,1.0,Wolff 1969 (2-3-4-2-4-3-2),-9.010119658020102,10.0
+manual texture only,1.0,1.0,Vogelsaenger 1972 (2-3-3-4-3-3-2),-7.573571968810654,9.0
+manual texture only,1.0,1.0,Stockmeier 1986 (13 groups),-0.7043355176141404,3.0
+manual texture only,1.0,1.0,Radulescu 1980 (6 sections),-3.0098039391220084,4.0
+manual texture only,1.0,1.0,Williams 1996 (V12 / intermezzo / last two),-13.092034033783875,15.0
+manual texture only,1.0,1.0,theme placement,-14.093432760506914,18.0
+manual texture only,1.0,1.0,"theme placement, all cuts",-13.878692265140444,17.0
+manual texture only,1.0,1.0,free segmentation,0.0,2.0
+manual texture only,1.0,1.0,linear growth,-13.083093575912073,14.0
+manual texture only,1.0,1.0,theme placement + trend,-9.65541215308599,11.0
+manual texture only,1.0,2.0,no blocks,-16.586515403480462,20.0
+manual texture only,1.0,2.0,"golden, 13/21 only",-17.0142861599478,21.0
+manual texture only,1.0,2.0,"golden, 13th statement (V12) only",-16.350671369081653,19.0
+manual texture only,1.0,2.0,Alain: 7 groups of 3,-10.626190911683096,13.0
+manual texture only,1.0,2.0,"golden, 8 and 13",-12.146199600337667,16.0
+manual texture only,1.0,2.0,"golden, nested (3,5,8,13,16,18)",-2.475793754016081,5.0
+manual texture only,1.0,2.0,halves/thirds,-8.761934314962105,12.0
+manual texture only,1.0,2.0,"simple ratios, nested",-3.7421989102978443,7.0
+manual texture only,1.0,2.0,groups of five,-3.0960931360835104,6.0
+manual texture only,1.0,2.0,regular groups (2-5),-3.987230558539977,8.0
+manual texture only,1.0,2.0,mirror-symmetric,0.8712644666116205,1.0
+manual texture only,1.0,2.0,Wolff 1969 (2-3-4-2-4-3-2),-8.093246073593093,10.0
+manual texture only,1.0,2.0,Vogelsaenger 1972 (2-3-3-4-3-3-2),-6.753487701430657,9.0
+manual texture only,1.0,2.0,Stockmeier 1986 (13 groups),-0.7186288295582699,3.0
+manual texture only,1.0,2.0,Radulescu 1980 (6 sections),-2.4037485703790935,4.0
+manual texture only,1.0,2.0,Williams 1996 (V12 / intermezzo / last two),-11.748777410310538,15.0
+manual texture only,1.0,2.0,theme placement,-12.68490801782599,18.0
+manual texture only,1.0,2.0,"theme placement, all cuts",-12.543946750013362,17.0
+manual texture only,1.0,2.0,free segmentation,0.0,2.0
+manual texture only,1.0,2.0,linear growth,-11.60633713606424,14.0
+manual texture only,1.0,2.0,theme placement + trend,-8.448455550023596,11.0
+manual texture only,10.0,0.5,no blocks,-5.1419101417044715,21.0
+manual texture only,10.0,0.5,"golden, 13/21 only",-3.462929265375692,20.0
+manual texture only,10.0,0.5,"golden, 13th statement (V12) only",-3.0447570134488444,19.0
+manual texture only,10.0,0.5,Alain: 7 groups of 3,-0.7127508112806424,13.0
+manual texture only,10.0,0.5,"golden, 8 and 13",-1.34605687943656,15.0
+manual texture only,10.0,0.5,"golden, nested (3,5,8,13,16,18)",0.7307947053533042,5.0
+manual texture only,10.0,0.5,halves/thirds,-0.3484529528120959,12.0
+manual texture only,10.0,0.5,"simple ratios, nested",1.0775155149525233,4.0
+manual texture only,10.0,0.5,groups of five,2.4833151965777063,1.0
+manual texture only,10.0,0.5,regular groups (2-5),1.615636411139036,3.0
+manual texture only,10.0,0.5,mirror-symmetric,0.10748447868232347,9.0
+manual texture only,10.0,0.5,Wolff 1969 (2-3-4-2-4-3-2),-0.06799618455968925,11.0
+manual texture only,10.0,0.5,Vogelsaenger 1972 (2-3-3-4-3-3-2),0.15680983488576317,7.0
+manual texture only,10.0,0.5,Stockmeier 1986 (13 groups),0.11038858852757016,8.0
+manual texture only,10.0,0.5,Radulescu 1980 (6 sections),1.9925187532520283,2.0
+manual texture only,10.0,0.5,Williams 1996 (V12 / intermezzo / last two),-1.6968627160248673,17.0
+manual texture only,10.0,0.5,theme placement,-1.813117244284797,18.0
+manual texture only,10.0,0.5,"theme placement, all cuts",-1.2853992417235247,14.0
+manual texture only,10.0,0.5,free segmentation,0.0,10.0
+manual texture only,10.0,0.5,linear growth,-1.5719021890446925,16.0
+manual texture only,10.0,0.5,theme placement + trend,0.4612012596783188,6.0
+manual texture only,10.0,1.0,no blocks,-5.098215677184442,21.0
+manual texture only,10.0,1.0,"golden, 13/21 only",-3.4280937970361265,20.0
+manual texture only,10.0,1.0,"golden, 13th statement (V12) only",-3.0120033758454667,19.0
+manual texture only,10.0,1.0,Alain: 7 groups of 3,-0.701481837547334,13.0
+manual texture only,10.0,1.0,"golden, 8 and 13",-1.32977903790362,15.0
+manual texture only,10.0,1.0,"golden, nested (3,5,8,13,16,18)",0.7246492046106994,5.0
+manual texture only,10.0,1.0,halves/thirds,-0.34522764863743305,12.0
+manual texture only,10.0,1.0,"simple ratios, nested",1.0692112485797054,4.0
+manual texture only,10.0,1.0,groups of five,2.465835858679071,1.0
+manual texture only,10.0,1.0,regular groups (2-5),1.6033149244466927,3.0
+manual texture only,10.0,1.0,mirror-symmetric,0.10624227285012466,9.0
+manual texture only,10.0,1.0,Wolff 1969 (2-3-4-2-4-3-2),-0.060506043395008646,11.0
+manual texture only,10.0,1.0,Vogelsaenger 1972 (2-3-3-4-3-3-2),0.16216594431699605,7.0
+manual texture only,10.0,1.0,Stockmeier 1986 (13 groups),0.11445882619494796,8.0
+manual texture only,10.0,1.0,Radulescu 1980 (6 sections),1.9782343960783066,2.0
+manual texture only,10.0,1.0,Williams 1996 (V12 / intermezzo / last two),-1.6742951340530965,17.0
+manual texture only,10.0,1.0,theme placement,-1.7919207559868369,18.0
+manual texture only,10.0,1.0,"theme placement, all cuts",-1.2656568527628451,14.0
+manual texture only,10.0,1.0,free segmentation,0.0,10.0
+manual texture only,10.0,1.0,linear growth,-1.5552198098246492,16.0
+manual texture only,10.0,1.0,theme placement + trend,0.4571141871409168,6.0
+manual texture only,10.0,2.0,no blocks,-5.0233549969838975,21.0
+manual texture only,10.0,2.0,"golden, 13/21 only",-3.3685777582315097,20.0
+manual texture only,10.0,2.0,"golden, 13th statement (V12) only",-2.9560832518136806,19.0
+manual texture only,10.0,2.0,Alain: 7 groups of 3,-0.6824695490179522,13.0
+manual texture only,10.0,2.0,"golden, 8 and 13",-1.3019992049246696,15.0
+manual texture only,10.0,2.0,"golden, nested (3,5,8,13,16,18)",0.7143012482521556,5.0
+manual texture only,10.0,2.0,halves/thirds,-0.3395614726132692,12.0
+manual texture only,10.0,2.0,"simple ratios, nested",1.0550449849367283,4.0
+manual texture only,10.0,2.0,groups of five,2.4360029693515344,1.0
+manual texture only,10.0,2.0,regular groups (2-5),1.5823010877066963,3.0
+manual texture only,10.0,2.0,mirror-symmetric,0.10414143035933421,9.0
+manual texture only,10.0,2.0,Wolff 1969 (2-3-4-2-4-3-2),-0.047998651949512805,11.0
+manual texture only,10.0,2.0,Vogelsaenger 1972 (2-3-3-4-3-3-2),0.1710297108589316,7.0
+manual texture only,10.0,2.0,Stockmeier 1986 (13 groups),0.12111156489305586,8.0
+manual texture only,10.0,2.0,Radulescu 1980 (6 sections),1.953798252972291,2.0
+manual texture only,10.0,2.0,Williams 1996 (V12 / intermezzo / last two),-1.6358822983969787,17.0
+manual texture only,10.0,2.0,theme placement,-1.755762856304699,18.0
+manual texture only,10.0,2.0,"theme placement, all cuts",-1.2321056741792518,14.0
+manual texture only,10.0,2.0,free segmentation,0.0,10.0
+manual texture only,10.0,2.0,linear growth,-1.5268689327565141,16.0
+manual texture only,10.0,2.0,theme placement + trend,0.44998028621040476,6.0
+texture + register,0.1,0.5,no blocks,-27.348020261028125,11.0
+texture + register,0.1,0.5,"golden, 13/21 only",-36.299584339424655,17.0
+texture + register,0.1,0.5,"golden, 13th statement (V12) only",-37.72052357638597,19.0
+texture + register,0.1,0.5,Alain: 7 groups of 3,-54.80791858772278,21.0
+texture + register,0.1,0.5,"golden, 8 and 13",-31.41489058876124,15.0
+texture + register,0.1,0.5,"golden, nested (3,5,8,13,16,18)",-20.172189539733722,5.0
+texture + register,0.1,0.5,halves/thirds,-27.698683159489008,12.0
+texture + register,0.1,0.5,"simple ratios, nested",-19.973351942894055,4.0
+texture + register,0.1,0.5,groups of five,-24.335061976428904,7.0
+texture + register,0.1,0.5,regular groups (2-5),-25.721206986154016,9.0
+texture + register,0.1,0.5,mirror-symmetric,-7.140284738083437,2.0
+texture + register,0.1,0.5,Wolff 1969 (2-3-4-2-4-3-2),-47.77411215003673,20.0
+texture + register,0.1,0.5,Vogelsaenger 1972 (2-3-3-4-3-3-2),-36.98189679358046,18.0
+texture + register,0.1,0.5,Stockmeier 1986 (13 groups),-11.148501397915311,3.0
+texture + register,0.1,0.5,Radulescu 1980 (6 sections),-28.263315097741327,13.0
+texture + register,0.1,0.5,Williams 1996 (V12 / intermezzo / last two),-29.720354374493922,14.0
+texture + register,0.1,0.5,theme placement,-26.216527897219066,10.0
+texture + register,0.1,0.5,"theme placement, all cuts",-25.363786969345995,8.0
+texture + register,0.1,0.5,free segmentation,0.0,1.0
+texture + register,0.1,0.5,linear growth,-33.070540925960756,16.0
+texture + register,0.1,0.5,theme placement + trend,-21.655857667132068,6.0
+texture + register,0.1,1.0,no blocks,-18.036104719933974,11.0
+texture + register,0.1,1.0,"golden, 13/21 only",-27.04510709617614,17.0
+texture + register,0.1,1.0,"golden, 13th statement (V12) only",-28.45643111431798,18.0
+texture + register,0.1,1.0,Alain: 7 groups of 3,-47.03664677367743,21.0
+texture + register,0.1,1.0,"golden, 8 and 13",-22.260986580548206,15.0
+texture + register,0.1,1.0,"golden, nested (3,5,8,13,16,18)",-12.656664659237265,4.0
+texture + register,0.1,1.0,halves/thirds,-18.665105377091948,12.0
+texture + register,0.1,1.0,"simple ratios, nested",-12.20282623983411,3.0
+texture + register,0.1,1.0,groups of five,-16.310721699564397,7.0
+texture + register,0.1,1.0,regular groups (2-5),-17.696902643095086,9.0
+texture + register,0.1,1.0,mirror-symmetric,-3.0254929105554993,2.0
+texture + register,0.1,1.0,Wolff 1969 (2-3-4-2-4-3-2),-40.15810305325107,20.0
+texture + register,0.1,1.0,Vogelsaenger 1972 (2-3-3-4-3-3-2),-30.27100159778655,19.0
+texture + register,0.1,1.0,Stockmeier 1986 (13 groups),-14.514233758838202,6.0
+texture + register,0.1,1.0,Radulescu 1980 (6 sections),-21.388089704497588,13.0
+texture + register,0.1,1.0,Williams 1996 (V12 / intermezzo / last two),-21.390363009517728,14.0
+texture + register,0.1,1.0,theme placement,-17.722693689740197,10.0
+texture + register,0.1,1.0,"theme placement, all cuts",-17.328925675332584,8.0
+texture + register,0.1,1.0,free segmentation,0.0,1.0
+texture + register,0.1,1.0,linear growth,-23.904446489763302,16.0
+texture + register,0.1,1.0,theme placement + trend,-13.436517167056309,5.0
+texture + register,0.1,2.0,no blocks,-9.558590332907158,6.0
+texture + register,0.1,2.0,"golden, 13/21 only",-18.666315646045746,16.0
+texture + register,0.1,2.0,"golden, 13th statement (V12) only",-20.06123562061299,17.0
+texture + register,0.1,2.0,Alain: 7 groups of 3,-40.99396644741171,21.0
+texture + register,0.1,2.0,"golden, 8 and 13",-14.049462091459759,12.0
+texture + register,0.1,2.0,"golden, nested (3,5,8,13,16,18)",-6.8644429683990325,5.0
+texture + register,0.1,2.0,halves/thirds,-10.646285377454774,9.0
+texture + register,0.1,2.0,"simple ratios, nested",-6.142594729451844,3.0
+texture + register,0.1,2.0,groups of five,-9.87879279916001,7.0
+texture + register,0.1,2.0,regular groups (2-5),-11.26500128509565,11.0
+texture + register,0.1,2.0,mirror-symmetric,-0.6329658681943329,2.0
+texture + register,0.1,2.0,Wolff 1969 (2-3-4-2-4-3-2),-34.38140175396899,20.0
+texture + register,0.1,2.0,Vogelsaenger 1972 (2-3-3-4-3-3-2),-25.764326224956392,19.0
+texture + register,0.1,2.0,Stockmeier 1986 (13 groups),-22.042782823833477,18.0
+texture + register,0.1,2.0,Radulescu 1980 (6 sections),-16.655995010203014,15.0
+texture + register,0.1,2.0,Williams 1996 (V12 / intermezzo / last two),-14.473997909473383,13.0
+texture + register,0.1,2.0,theme placement,-10.42654165125947,8.0
+texture + register,0.1,2.0,"theme placement, all cuts",-10.853396673599775,10.0
+texture + register,0.1,2.0,free segmentation,0.0,1.0
+texture + register,0.1,2.0,linear growth,-15.673393821324737,14.0
+texture + register,0.1,2.0,theme placement + trend,-6.5639029589293045,4.0
+texture + register,1.0,0.5,no blocks,-27.907134868980165,20.0
+texture + register,1.0,0.5,"golden, 13/21 only",-26.987682697149523,19.0
+texture + register,1.0,0.5,"golden, 13th statement (V12) only",-28.219084259607712,21.0
+texture + register,1.0,0.5,Alain: 7 groups of 3,-15.922667738165273,15.0
+texture + register,1.0,0.5,"golden, 8 and 13",-22.868724982996127,17.0
+texture + register,1.0,0.5,"golden, nested (3,5,8,13,16,18)",-3.501145681897526,5.0
+texture + register,1.0,0.5,halves/thirds,-20.033128552678477,16.0
+texture + register,1.0,0.5,"simple ratios, nested",-4.8232913336285606,8.0
+texture + register,1.0,0.5,groups of five,-4.559932252305828,7.0
+texture + register,1.0,0.5,regular groups (2-5),-4.40915930696724,6.0
+texture + register,1.0,0.5,mirror-symmetric,-0.6322482069580246,3.0
+texture + register,1.0,0.5,Wolff 1969 (2-3-4-2-4-3-2),-11.380481301443012,12.0
+texture + register,1.0,0.5,Vogelsaenger 1972 (2-3-3-4-3-3-2),-5.55118932802236,9.0
+texture + register,1.0,0.5,Stockmeier 1986 (13 groups),1.6227158160079398,1.0
+texture + register,1.0,0.5,Radulescu 1980 (6 sections),-2.0738311556143003,4.0
+texture + register,1.0,0.5,Williams 1996 (V12 / intermezzo / last two),-12.90603919845671,14.0
+texture + register,1.0,0.5,theme placement,-12.20447459594402,13.0
+texture + register,1.0,0.5,"theme placement, all cuts",-10.54592588857929,11.0
+texture + register,1.0,0.5,free segmentation,0.0,2.0
+texture + register,1.0,0.5,linear growth,-24.60839210974285,18.0
+texture + register,1.0,0.5,theme placement + trend,-9.217289576945234,10.0
+texture + register,1.0,1.0,no blocks,-26.208209570828615,20.0
+texture + register,1.0,1.0,"golden, 13/21 only",-25.33783372872807,19.0
+texture + register,1.0,1.0,"golden, 13th statement (V12) only",-26.5615100379502,21.0
+texture + register,1.0,1.0,Alain: 7 groups of 3,-14.890285342639402,15.0
+texture + register,1.0,1.0,"golden, 8 and 13",-21.298413950217082,17.0
+texture + register,1.0,1.0,"golden, nested (3,5,8,13,16,18)",-2.789859718244827,5.0
+texture + register,1.0,1.0,halves/thirds,-18.545424090466042,16.0
+texture + register,1.0,1.0,"simple ratios, nested",-4.013739122078505,8.0
+texture + register,1.0,1.0,groups of five,-3.646302990944605,6.0
+texture + register,1.0,1.0,regular groups (2-5),-3.748785711829555,7.0
+texture + register,1.0,1.0,mirror-symmetric,-0.6820694087338097,3.0
+texture + register,1.0,1.0,Wolff 1969 (2-3-4-2-4-3-2),-10.434370740990403,12.0
+texture + register,1.0,1.0,Vogelsaenger 1972 (2-3-3-4-3-3-2),-4.879590439138781,9.0
+texture + register,1.0,1.0,Stockmeier 1986 (13 groups),1.5537358641295214,1.0
+texture + register,1.0,1.0,Radulescu 1980 (6 sections),-1.4743815416271673,4.0
+texture + register,1.0,1.0,Williams 1996 (V12 / intermezzo / last two),-11.671182461587534,14.0
+texture + register,1.0,1.0,theme placement,-11.034383235595328,13.0
+texture + register,1.0,1.0,"theme placement, all cuts",-9.404311252751882,11.0
+texture + register,1.0,1.0,free segmentation,0.0,2.0
+texture + register,1.0,1.0,linear growth,-23.024221864165725,18.0
+texture + register,1.0,1.0,theme placement + trend,-8.1923946649394,10.0
+texture + register,1.0,2.0,no blocks,-23.556073276397967,20.0
+texture + register,1.0,2.0,"golden, 13/21 only",-22.770158137720273,19.0
+texture + register,1.0,2.0,"golden, 13th statement (V12) only",-23.980626725813806,21.0
+texture + register,1.0,2.0,Alain: 7 groups of 3,-13.338613406790216,15.0
+texture + register,1.0,2.0,"golden, 8 and 13",-18.863677615982454,17.0
+texture + register,1.0,2.0,"golden, nested (3,5,8,13,16,18)",-1.7288903839607883,5.0
+texture + register,1.0,2.0,halves/thirds,-16.244715356711936,16.0
+texture + register,1.0,2.0,"simple ratios, nested",-2.798006014098462,8.0
+texture + register,1.0,2.0,groups of five,-2.274504936632866,6.0
+texture + register,1.0,2.0,regular groups (2-5),-2.728835970898274,7.0
+texture + register,1.0,2.0,mirror-symmetric,-0.7425038839465401,4.0
+texture + register,1.0,2.0,Wolff 1969 (2-3-4-2-4-3-2),-9.025500760089244,12.0
+texture + register,1.0,2.0,Vogelsaenger 1972 (2-3-3-4-3-3-2),-3.895463378626232,9.0
+texture + register,1.0,2.0,Stockmeier 1986 (13 groups),1.3890850081850772,1.0
+texture + register,1.0,2.0,Radulescu 1980 (6 sections),-0.5981329068405898,3.0
+texture + register,1.0,2.0,Williams 1996 (V12 / intermezzo / last two),-9.784608252602595,14.0
+texture + register,1.0,2.0,theme placement,-9.245224513914422,13.0
+texture + register,1.0,2.0,"theme placement, all cuts",-7.667229957292079,11.0
+texture + register,1.0,2.0,free segmentation,0.0,2.0
+texture + register,1.0,2.0,linear growth,-20.566889914684623,18.0
+texture + register,1.0,2.0,theme placement + trend,-6.635895923118483,10.0
+texture + register,10.0,0.5,no blocks,-8.537325385914698,21.0
+texture + register,10.0,0.5,"golden, 13/21 only",-4.956557069472979,18.0
+texture + register,10.0,0.5,"golden, 13th statement (V12) only",-5.480815341819607,20.0
+texture + register,10.0,0.5,Alain: 7 groups of 3,-0.869637439951191,14.0
+texture + register,10.0,0.5,"golden, 8 and 13",-3.0341409604837963,17.0
+texture + register,10.0,0.5,"golden, nested (3,5,8,13,16,18)",1.0322520943578866,7.0
+texture + register,10.0,0.5,halves/thirds,-2.407783206792317,16.0
+texture + register,10.0,0.5,"simple ratios, nested",1.9061488056213989,4.0
+texture + register,10.0,0.5,groups of five,3.718301710347646,1.0
+texture + register,10.0,0.5,regular groups (2-5),2.6913267543405937,2.0
+texture + register,10.0,0.5,mirror-symmetric,0.22744546351475492,10.0
+texture + register,10.0,0.5,Wolff 1969 (2-3-4-2-4-3-2),0.271652629878929,9.0
+texture + register,10.0,0.5,Vogelsaenger 1972 (2-3-3-4-3-3-2),1.2102170855808936,6.0
+texture + register,10.0,0.5,Stockmeier 1986 (13 groups),0.8158117420416602,8.0
+texture + register,10.0,0.5,Radulescu 1980 (6 sections),2.686469379414916,3.0
+texture + register,10.0,0.5,Williams 1996 (V12 / intermezzo / last two),-1.1713575390319875,15.0
+texture + register,10.0,0.5,theme placement,-0.619422676563147,13.0
+texture + register,10.0,0.5,"theme placement, all cuts",-0.18683243532234428,12.0
+texture + register,10.0,0.5,free segmentation,0.0,11.0
+texture + register,10.0,0.5,linear growth,-4.988775765884839,19.0
+texture + register,10.0,0.5,theme placement + trend,1.5075052161086546,5.0
+texture + register,10.0,1.0,no blocks,-8.46437006016589,21.0
+texture + register,10.0,1.0,"golden, 13/21 only",-4.902171030190971,18.0
+texture + register,10.0,1.0,"golden, 13th statement (V12) only",-5.424224793265012,20.0
+texture + register,10.0,1.0,Alain: 7 groups of 3,-0.8516807645909807,14.0
+texture + register,10.0,1.0,"golden, 8 and 13",-2.9980089566776655,17.0
+texture + register,10.0,1.0,"golden, nested (3,5,8,13,16,18)",1.0266570058054754,7.0
+texture + register,10.0,1.0,halves/thirds,-2.382700656146369,16.0
+texture + register,10.0,1.0,"simple ratios, nested",1.8888251177244797,4.0
+texture + register,10.0,1.0,groups of five,3.691400663474724,1.0
+texture + register,10.0,1.0,regular groups (2-5),2.6698545261583604,2.0
+texture + register,10.0,1.0,mirror-symmetric,0.2235570923061232,10.0
+texture + register,10.0,1.0,Wolff 1969 (2-3-4-2-4-3-2),0.2813443538771594,9.0
+texture + register,10.0,1.0,Vogelsaenger 1972 (2-3-3-4-3-3-2),1.209966474737712,6.0
+texture + register,10.0,1.0,Stockmeier 1986 (13 groups),0.8150924468971539,8.0
+texture + register,10.0,1.0,Radulescu 1980 (6 sections),2.6686440408420253,3.0
+texture + register,10.0,1.0,Williams 1996 (V12 / intermezzo / last two),-1.1457330782948247,15.0
+texture + register,10.0,1.0,theme placement,-0.6118151089137314,13.0
+texture + register,10.0,1.0,"theme placement, all cuts",-0.16981459439142554,12.0
+texture + register,10.0,1.0,free segmentation,0.0,11.0
+texture + register,10.0,1.0,linear growth,-4.945986698637398,19.0
+texture + register,10.0,1.0,theme placement + trend,1.4824383786425983,5.0
+texture + register,10.0,2.0,no blocks,-8.339422762968127,21.0
+texture + register,10.0,2.0,"golden, 13/21 only",-4.809360332397318,18.0
+texture + register,10.0,2.0,"golden, 13th statement (V12) only",-5.327610136541239,20.0
+texture + register,10.0,2.0,Alain: 7 groups of 3,-0.821495620639439,14.0
+texture + register,10.0,2.0,"golden, 8 and 13",-2.9364335287150993,17.0
+texture + register,10.0,2.0,"golden, nested (3,5,8,13,16,18)",1.0170766487817104,7.0
+texture + register,10.0,2.0,halves/thirds,-2.339833089121271,16.0
+texture + register,10.0,2.0,"simple ratios, nested",1.8593123316682068,4.0
+texture + register,10.0,2.0,groups of five,3.6454738621714,1.0
+texture + register,10.0,2.0,regular groups (2-5),2.633247410971819,3.0
+texture + register,10.0,2.0,mirror-symmetric,0.2170020194204767,10.0
+texture + register,10.0,2.0,Wolff 1969 (2-3-4-2-4-3-2),0.29737262082642246,9.0
+texture + register,10.0,2.0,Vogelsaenger 1972 (2-3-3-4-3-3-2),1.2090797740330004,6.0
+texture + register,10.0,2.0,Stockmeier 1986 (13 groups),0.8134236868037306,8.0
+texture + register,10.0,2.0,Radulescu 1980 (6 sections),2.638036416744285,2.0
+texture + register,10.0,2.0,Williams 1996 (V12 / intermezzo / last two),-1.1022809497915773,15.0
+texture + register,10.0,2.0,theme placement,-0.5987792992824552,13.0
+texture + register,10.0,2.0,"theme placement, all cuts",-0.1411037687945509,12.0
+texture + register,10.0,2.0,free segmentation,0.0,11.0
+texture + register,10.0,2.0,linear growth,-4.87302419303461,19.0
+texture + register,10.0,2.0,theme placement + trend,1.4396988327653162,5.0

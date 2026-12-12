@@ -1,0 +1,7 @@
+index,peaks,peak_values,argmax,corr_with_all_four
+all four,V4 V8 V12 V17 V20,0.14 0.65 0.69 1.29 1.10,V17,1.0
+without notes,V4 V6 V8 V12 V15 V17 V20,0.12 0.21 0.42 0.61 0.15 1.00 0.78,V17,0.975
+without onsets,V4 V8 V12 V17 V20,0.41 0.72 0.78 0.90 1.39,V20,0.924
+without poly,V8 V12 V15 V17 V20,0.71 0.78 0.60 1.82 0.78,V17,0.915
+without span,V4 V8 V12 V17 V20,0.01 0.74 0.61 1.45 1.44,V17,0.917
+first principal component,V8 V12 V15 V17 V20,1.27 1.27 0.73 3.33 1.39,V17,0.908

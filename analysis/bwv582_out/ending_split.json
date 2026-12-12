@@ -1,0 +1,38 @@
+{
+ "bach_V20_bits": 2.7809824406080623,
+ "material": {
+  "V20_rank_of_20": 1,
+  "V20_mean_when_last": 2.7953115660219563,
+  "runner_up": {
+   "variation": 10.0,
+   "mean_bits_when_last": 3.121332560952319
+  },
+  "mean_over_all_variations": 4.794944915665977
+ },
+ "order_given_V20_last": {
+  "random_rest_mean": 2.794401321448127,
+  "share_le_bach": 0.224
+ },
+ "order_V16_V19": {
+  "n_orders": 24,
+  "bach_rank": 7,
+  "best": {
+   "order": [
+    19,
+    16,
+    17,
+    18
+   ],
+   "bits": 2.7541661268990305
+  },
+  "worst": {
+   "order": [
+    19,
+    18,
+    16,
+    17
+   ],
+   "bits": 2.8124794318843818
+  }
+ }
+}

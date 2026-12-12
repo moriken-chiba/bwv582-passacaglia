@@ -1,0 +1,204 @@
+{
+ "golden_vs_no_blocks": {
+  "principal components (90%) | uniform over number of boundaries | golden, 13/21 only": {
+   "below_no_blocks": 18,
+   "of": 27,
+   "below_free": 27,
+   "median_vs_none": -1.41
+  },
+  "principal components (90%) | uniform over number of boundaries | golden, 13th statement (V12) only": {
+   "below_no_blocks": 18,
+   "of": 27,
+   "below_free": 27,
+   "median_vs_none": -1.67
+  },
+  "principal components (90%) | uniform over sets | golden, 13/21 only": {
+   "below_no_blocks": 18,
+   "of": 27,
+   "below_free": 27,
+   "median_vs_none": -1.41
+  },
+  "principal components (90%) | uniform over sets | golden, 13th statement (V12) only": {
+   "below_no_blocks": 18,
+   "of": 27,
+   "below_free": 27,
+   "median_vs_none": -1.67
+  },
+  "standardised features | uniform over number of boundaries | golden, 13/21 only": {
+   "below_no_blocks": 15,
+   "of": 27,
+   "below_free": 27,
+   "median_vs_none": -0.24
+  },
+  "standardised features | uniform over number of boundaries | golden, 13th statement (V12) only": {
+   "below_no_blocks": 15,
+   "of": 27,
+   "below_free": 27,
+   "median_vs_none": -0.35
+  },
+  "standardised features | uniform over sets | golden, 13/21 only": {
+   "below_no_blocks": 15,
+   "of": 27,
+   "below_free": 27,
+   "median_vs_none": -0.24
+  },
+  "standardised features | uniform over sets | golden, 13th statement (V12) only": {
+   "below_no_blocks": 15,
+   "of": 27,
+   "below_free": 27,
+   "median_vs_none": -0.35
+  }
+ },
+ "top4": {
+  "principal components (90%) | uniform over number of boundaries": [
+   [
+    "Stockmeier 1986 (13 groups)",
+    1.0
+   ],
+   [
+    "Vogelsaenger 1972 (2-3-3-4-3-3-2)",
+    0.92
+   ],
+   [
+    "Radulescu 1980 (6 sections)",
+    0.17
+   ],
+   [
+    "mirror-symmetric",
+    0.1
+   ]
+  ],
+  "principal components (90%) | uniform over sets": [
+   [
+    "Stockmeier 1986 (13 groups)",
+    0.7
+   ],
+   [
+    "Vogelsaenger 1972 (2-3-3-4-3-3-2)",
+    0.19
+   ],
+   [
+    "mirror-symmetric",
+    0.05
+   ],
+   [
+    "free segmentation",
+    0.0
+   ]
+  ],
+  "standardised features | uniform over number of boundaries": [
+   [
+    "Stockmeier 1986 (13 groups)",
+    0.26
+   ],
+   [
+    "mirror-symmetric",
+    0.2
+   ],
+   [
+    "free segmentation",
+    0.0
+   ],
+   [
+    "Radulescu 1980 (6 sections)",
+    -0.49
+   ]
+  ],
+  "standardised features | uniform over sets": [
+   [
+    "Stockmeier 1986 (13 groups)",
+    0.11
+   ],
+   [
+    "mirror-symmetric",
+    0.11
+   ],
+   [
+    "free segmentation",
+    0.0
+   ],
+   [
+    "Radulescu 1980 (6 sections)",
+    -1.47
+   ]
+  ]
+ },
+ "ic_continuous": [
+  {
+   "model": "continuous lines",
+   "w_ltm": 0.0,
+   "null": "full",
+   "ending_bits": 2.697,
+   "lowest_variation": 20,
+   "runner_up": 10,
+   "runner_up_bits": 3.012,
+   "perm_ending_mean": 4.67,
+   "share_le": 0.029,
+   "p": 0.0295
+  },
+  {
+   "model": "continuous lines",
+   "w_ltm": 0.0,
+   "null": "within blocks",
+   "ending_bits": 2.697,
+   "lowest_variation": 20,
+   "runner_up": 10,
+   "runner_up_bits": 3.012,
+   "perm_ending_mean": 4.1,
+   "share_le": 0.189,
+   "p": 0.1894
+  },
+  {
+   "model": "continuous lines",
+   "w_ltm": 0.5,
+   "null": "full",
+   "ending_bits": 2.763,
+   "lowest_variation": 20,
+   "runner_up": 10,
+   "runner_up_bits": 2.931,
+   "perm_ending_mean": 4.79,
+   "share_le": 0.02,
+   "p": 0.0205
+  },
+  {
+   "model": "continuous lines",
+   "w_ltm": 0.5,
+   "null": "within blocks",
+   "ending_bits": 2.763,
+   "lowest_variation": 20,
+   "runner_up": 10,
+   "runner_up_bits": 2.931,
+   "perm_ending_mean": 4.36,
+   "share_le": 0.149,
+   "p": 0.1494
+  }
+ ],
+ "harmony_strict": {
+  "pedal_variations_root_differences": {
+   "mean": 4.466666666666667,
+   "min": 1,
+   "max": 10
+  },
+  "V11": {
+   "positions": 14,
+   "bass_equals_theme": 0,
+   "theme_a_sixth_above": 9,
+   "theme_a_third_above": 5,
+   "root_differs_from_pedal_modal": 3
+  },
+  "V12": {
+   "positions": 14,
+   "bass_equals_theme": 0,
+   "theme_a_sixth_above": 9,
+   "theme_a_third_above": 4,
+   "root_differs_from_pedal_modal": 5
+  },
+  "V13": {
+   "positions": 14,
+   "bass_equals_theme": 4,
+   "theme_a_sixth_above": 3,
+   "theme_a_third_above": 6,
+   "root_differs_from_pedal_modal": 2
+  }
+ }
+}

@@ -1,0 +1,81 @@
+feature_mode,prior,model,median,lo,hi,times_best,median_rank
+principal components (90%),uniform over number of boundaries,Alain: 7 groups of 3,-4.126566271616326,-31.868276102369848,0.49370853547932825,0,12.0
+principal components (90%),uniform over number of boundaries,Radulescu 1980 (6 sections),0.16675238435290396,-23.330767228582843,1.3984145245131288,0,4.0
+principal components (90%),uniform over number of boundaries,Stockmeier 1986 (13 groups),1.0024579631622146,-8.31926579546274,5.568599839201909,10,3.0
+principal components (90%),uniform over number of boundaries,Vogelsaenger 1972 (2-3-3-4-3-3-2),0.92206774700864,-21.55036292303849,1.724863129929446,0,4.0
+principal components (90%),uniform over number of boundaries,Williams 1996 (V12 / intermezzo / last two),-3.206594548847036,-21.37929531198249,-0.19685486718569223,0,12.0
+principal components (90%),uniform over number of boundaries,Wolff 1969 (2-3-4-2-4-3-2),-0.8689005277861384,-23.684941416627638,1.1256488104874052,0,7.0
+principal components (90%),uniform over number of boundaries,free segmentation,0.0,0.0,0.0,2,5.0
+principal components (90%),uniform over number of boundaries,"golden, 13/21 only",-8.42326182077855,-23.728946065772945,-2.0227856409941865,0,18.0
+principal components (90%),uniform over number of boundaries,"golden, 13th statement (V12) only",-8.787434669994383,-23.663291065017845,-2.1786295218208807,0,19.0
+principal components (90%),uniform over number of boundaries,"golden, 8 and 13",-7.34062537500283,-22.37128782625912,-1.2078596397671362,0,16.0
+principal components (90%),uniform over number of boundaries,"golden, nested (3,5,8,13,16,18)",-0.5042966803983688,-20.429737071036996,0.5467500088200268,0,7.0
+principal components (90%),uniform over number of boundaries,groups of five,-1.3514839902579467,-20.745129431932767,1.462302612409502,9,8.0
+principal components (90%),uniform over number of boundaries,halves/thirds,-5.981242155405084,-20.831609232669408,-0.6706840124084579,0,14.0
+principal components (90%),uniform over number of boundaries,linear growth,-7.446017367406341,-21.79043165725203,-1.8770008967994443,0,17.0
+principal components (90%),uniform over number of boundaries,mirror-symmetric,0.10192024545983713,-7.135662973480123,2.0554394280754025,5,3.0
+principal components (90%),uniform over number of boundaries,no blocks,-6.9054496371320795,-17.83566933920922,1.7392973165129035,1,17.0
+principal components (90%),uniform over number of boundaries,regular groups (2-5),-0.5705863085374574,-22.090645433505486,1.1080993083149338,0,7.0
+principal components (90%),uniform over number of boundaries,"simple ratios, nested",-2.775169332058965,-20.76374147607727,0.4839771236656816,0,8.0
+principal components (90%),uniform over number of boundaries,theme placement,-5.1315167716504675,-21.39665771956767,-0.6500688657957028,0,14.0
+principal components (90%),uniform over number of boundaries,"theme placement, all cuts",-4.851808326027125,-24.152287234988037,-0.1432845724465892,0,13.0
+principal components (90%),uniform over sets,Alain: 7 groups of 3,-4.876231819726712,-32.345178749548694,0.16246687422648165,0,12.0
+principal components (90%),uniform over sets,Radulescu 1980 (6 sections),-0.5829131637574818,-23.80766987576169,1.1004680334128807,0,5.0
+principal components (90%),uniform over sets,Stockmeier 1986 (13 groups),0.697379855862124,-7.853359702186893,4.803620110147023,10,3.0
+principal components (90%),uniform over sets,Vogelsaenger 1972 (2-3-3-4-3-3-2),0.19360519465845982,-22.027265570217338,1.0663782847966559,0,4.0
+principal components (90%),uniform over sets,Williams 1996 (V12 / intermezzo / last two),-3.8047771945961273,-21.856197959161335,-0.47913247444311935,0,12.0
+principal components (90%),uniform over sets,Wolff 1969 (2-3-4-2-4-3-2),-1.5222432585985075,-24.161844063806484,0.7918170147285366,0,6.0
+principal components (90%),uniform over sets,free segmentation,0.0,0.0,0.0,2,3.0
+principal components (90%),uniform over sets,"golden, 13/21 only",-9.140721068404929,-24.20584871295179,-2.352764247608661,0,18.0
+principal components (90%),uniform over sets,"golden, 13th statement (V12) only",-9.71869302831675,-24.14019371219669,-2.4330502221714028,0,19.0
+principal components (90%),uniform over sets,"golden, 8 and 13",-7.8608832759197185,-22.564681371128984,-1.5372446112683065,0,16.0
+principal components (90%),uniform over sets,"golden, nested (3,5,8,13,16,18)",-1.4644987610731732,-20.748693179251177,0.26423084568497757,0,7.0
+principal components (90%),uniform over sets,groups of five,-2.0138518852706113,-21.222032079111614,1.182720328571989,9,8.0
+principal components (90%),uniform over sets,halves/thirds,-6.616996884446195,-20.916408639238142,-0.706203240172016,0,14.0
+principal components (90%),uniform over sets,linear growth,-8.279828646206283,-22.267334304430875,-2.1314215971499664,0,17.0
+principal components (90%),uniform over sets,mirror-symmetric,0.05427795422366444,-8.100119346027782,2.818846021465191,5,3.0
+principal components (90%),uniform over sets,no blocks,-7.537210702273683,-18.312571986388065,3.3716892098956635,1,17.0
+principal components (90%),uniform over sets,regular groups (2-5),-1.232954203550122,-22.567548080684332,0.7742675125560652,0,7.0
+principal components (90%),uniform over sets,"simple ratios, nested",-3.0332452727392933,-20.801165832634638,0.0801964258063208,0,8.0
+principal components (90%),uniform over sets,theme placement,-5.945721089389181,-21.636473108483415,-1.1498749477568424,0,14.0
+principal components (90%),uniform over sets,"theme placement, all cuts",-5.569267573653505,-24.629189882166884,-0.47326317906106397,0,13.0
+standardised features,uniform over number of boundaries,Alain: 7 groups of 3,-13.731777661635647,-53.67259818270463,-0.5303632764218662,0,14.0
+standardised features,uniform over number of boundaries,Radulescu 1980 (6 sections),-0.48929207633909755,-36.9957332017031,2.9345628191330775,0,4.0
+standardised features,uniform over number of boundaries,Stockmeier 1986 (13 groups),0.264015160327574,-25.080061610310167,3.244620961826911,6,3.0
+standardised features,uniform over number of boundaries,Vogelsaenger 1972 (2-3-3-4-3-3-2),-4.526717133005775,-45.618610681379494,1.4636317724256855,0,9.0
+standardised features,uniform over number of boundaries,Williams 1996 (V12 / intermezzo / last two),-11.400565770284373,-43.02209582517142,-0.8477289513988921,0,13.0
+standardised features,uniform over number of boundaries,Wolff 1969 (2-3-4-2-4-3-2),-9.449281275702333,-48.35224284038486,0.5519246192191076,0,10.0
+standardised features,uniform over number of boundaries,free segmentation,0.0,0.0,0.0,6,2.0
+standardised features,uniform over number of boundaries,"golden, 13/21 only",-21.865929164946238,-42.64439390844487,-3.2164714856354237,0,18.0
+standardised features,uniform over number of boundaries,"golden, 13th statement (V12) only",-23.076397753039714,-41.93208345472141,-2.8039769792175946,0,18.0
+standardised features,uniform over number of boundaries,"golden, 8 and 13",-17.37441834375403,-36.98811593264881,-1.158532068695962,0,15.0
+standardised features,uniform over number of boundaries,"golden, nested (3,5,8,13,16,18)",-2.247707528080184,-31.174781213751714,1.0495789294756435,0,5.0
+standardised features,uniform over number of boundaries,groups of five,-2.6612135256565352,-33.5462738675223,3.9663951500658072,9,6.0
+standardised features,uniform over number of boundaries,halves/thirds,-14.089017403133312,-32.55149181118358,-0.09918954862732221,0,11.0
+standardised features,uniform over number of boundaries,linear growth,-18.710672607801484,-35.916964831212965,-1.3747626601604281,0,15.0
+standardised features,uniform over number of boundaries,mirror-symmetric,0.2028438142172888,-6.037332737452687,1.9984888065812925,6,3.0
+standardised features,uniform over number of boundaries,no blocks,-18.890735909448864,-36.25655586776065,-4.8712487243878115,0,19.0
+standardised features,uniform over number of boundaries,regular groups (2-5),-3.1489696306684607,-34.9292275392431,2.939420194058755,0,7.0
+standardised features,uniform over number of boundaries,"simple ratios, nested",-4.106198731389497,-30.93135088479059,2.0937489241441085,0,4.0
+standardised features,uniform over number of boundaries,theme placement,-11.461387458998928,-39.77644913542068,-0.22291546086796643,0,12.0
+standardised features,uniform over number of boundaries,"theme placement, all cuts",-11.24043588835437,-44.3649957866015,0.11344822959819112,0,12.0
+standardised features,uniform over sets,Alain: 7 groups of 3,-14.377259455430789,-54.80791858772278,-0.6824695490179522,0,14.0
+standardised features,uniform over sets,Radulescu 1980 (6 sections),-1.4743815416271104,-37.04214615996008,2.7890972300201327,0,4.0
+standardised features,uniform over sets,Stockmeier 1986 (13 groups),0.11445882619491954,-22.04278282383342,2.3570765904245548,6,3.0
+standardised features,uniform over sets,Vogelsaenger 1972 (2-3-3-4-3-3-2),-5.55118932802236,-45.66502363963647,1.2102170855808936,0,9.0
+standardised features,uniform over sets,Williams 1996 (V12 / intermezzo / last two),-11.748777410310538,-43.0685087834284,-1.1022809497915773,0,13.0
+standardised features,uniform over sets,Wolff 1969 (2-3-4-2-4-3-2),-9.665975601613155,-48.39865579864184,0.29737262082642246,0,10.0
+standardised features,uniform over sets,free segmentation,0.0,0.0,0.0,5,2.0
+standardised features,uniform over sets,"golden, 13/21 only",-22.770158137720273,-42.69080686670185,-3.3685777582315097,0,18.0
+standardised features,uniform over sets,"golden, 13th statement (V12) only",-23.43142249889769,-41.97849641297839,-2.9560832518136806,0,18.0
+standardised features,uniform over sets,"golden, 8 and 13",-17.028446648435903,-36.746951980814174,-1.3019992049246696,0,15.0
+standardised features,uniform over sets,"golden, nested (3,5,8,13,16,18)",-2.475793754016081,-30.674848404729005,1.221902012500351,0,5.0
+standardised features,uniform over sets,groups of five,-3.5247741072873566,-33.59268682577928,3.718301710347646,9,6.0
+standardised features,uniform over sets,halves/thirds,-14.073747801301806,-32.192681834622675,-0.3395614726132692,0,11.0
+standardised features,uniform over sets,linear growth,-19.11678966608912,-35.963377789469945,-1.5268689327565141,0,15.0
+standardised features,uniform over sets,mirror-symmetric,0.10748447868232347,-7.140284738083437,3.070963744718938,7,3.0
+standardised features,uniform over sets,no blocks,-18.24369320491175,-36.30296882601763,-5.0233549969838975,0,19.0
+standardised features,uniform over sets,regular groups (2-5),-3.987230558539977,-34.97564049750008,2.6913267543405937,0,7.0
+standardised features,uniform over sets,"simple ratios, nested",-4.170841077759064,-30.33825396008305,1.9061488056213989,0,4.0
+standardised features,uniform over sets,theme placement,-12.20447459594402,-39.57380969402129,-0.5987792992823984,0,12.0
+standardised features,uniform over sets,"theme placement, all cuts",-10.853396673599775,-44.41140874485848,-0.14110376879449404,0,12.0

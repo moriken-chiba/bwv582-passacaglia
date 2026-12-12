@@ -1,0 +1,43 @@
+@page{size:A4;margin:20mm 20mm 20mm 20mm;
+ @top-right{content:var(--rh);font:8pt 'Noto Sans CJK JP',sans-serif;color:#8a91a1}
+ @bottom-center{content:counter(page);font:8.5pt 'Noto Sans CJK JP',sans-serif;color:#6b7385}}
+@page:first{@top-right{content:none}}
+html{--rh:''}
+body{font-family:'Acc','SrcSerif','Noto Serif CJK JP',serif;font-size:10pt;line-height:1.72;color:#1b2333;text-align:justify;hanging-punctuation:allow-end}
+body.en{line-height:1.5;hyphens:manual}
+.titleblock{text-align:center;margin:2mm 0 6mm}
+.track{display:inline-block;font:600 8pt 'Acc','InterL','Noto Sans CJK JP',sans-serif;letter-spacing:.06em;color:#c9772b;border:.7pt solid #c9772b;border-radius:3pt;padding:.6mm 2.5mm;margin-bottom:4mm}
+.ptitle{font:700 19pt/1.3 'Acc','InterL','Noto Sans CJK JP',sans-serif;color:#1f2a44;margin:0 0 2mm}
+.psub{font:500 11.5pt/1.45 'Acc','InterL','Noto Sans CJK JP',sans-serif;color:#3a4256;margin-bottom:5mm}
+.pauthor{font:600 11pt 'Acc','InterL','Noto Sans CJK JP',sans-serif}
+.paff,.pdate{font:9pt 'Acc','InterL','Noto Sans CJK JP',sans-serif;color:#6b7385}
+.aibox{border-left:3pt solid #c9772b;background:#fbf3ec;padding:1.5mm 4mm;margin:0 0 4mm;font-size:9pt;line-height:1.6}
+.aibox p{margin:1mm 0}
+.abstract{background:#f3f4f7;padding:2.5mm 5mm;margin:0 0 5mm;font-size:9.3pt;line-height:1.62}
+.abstract p{margin:1mm 0}
+h2{font:700 12.5pt 'Acc','InterL','Noto Sans CJK JP',sans-serif;color:#1f2a44;margin:6mm 0 2mm;break-after:avoid;border-bottom:.6pt solid #d5d9e1;padding-bottom:1mm}
+h3{font:700 10.5pt 'Acc','InterL','Noto Sans CJK JP',sans-serif;color:#1f2a44;margin:4mm 0 1.5mm;break-after:avoid}
+p{margin:1.6mm 0;orphans:2;widows:2}
+ul,ol{margin:1.5mm 0;padding-left:6mm}li{margin:.6mm 0}
+.thm{border:.7pt solid #1f2a44;border-radius:2pt;padding:1mm 4mm;margin:3mm 0;break-inside:avoid;background:#fff}
+table{border-collapse:collapse;width:100%;margin:2.5mm 0 1mm;font-size:8.8pt;line-height:1.45;break-inside:avoid;text-align:left}
+caption{caption-side:top;text-align:left;font:600 8.8pt 'Acc','InterL','Noto Sans CJK JP',sans-serif;color:#1f2a44;padding-bottom:1.2mm}
+th{background:#1f2a44;color:#fff;font:600 8.5pt 'Acc','InterL','Noto Sans CJK JP',sans-serif;padding:1.3mm 2mm}
+td{border-bottom:.5pt solid #d5d9e1;padding:1.1mm 2mm;font-variant-numeric:tabular-nums}
+figure{margin:4mm 0;break-inside:avoid}figure svg{width:100%;height:auto}
+figcaption{font:8.8pt/1.5 'Acc','InterL','Noto Sans CJK JP',sans-serif;color:#3a4256;margin-top:1.5mm}
+math{font-size:1.05em}
+code{font:8.8pt 'JBMono',monospace}
+dl.refs{font-size:8.6pt;line-height:1.5;display:grid;grid-template-columns:16mm 1fr;gap:.8mm 2mm}
+dl.refs dt{font-weight:600;color:#1f2a44}dl.refs dd{margin:0}
+th[style*='right']{text-align:right!important}
+[data-split-to]{text-align-last:start!important}
+table td:first-child,table th:first-child{width:36%}
+td[style*='right'],th[style*='right']{white-space:nowrap}
+h2,h3{break-after:avoid;page-break-after:avoid}
+h2:last-of-type ~ p{break-inside:avoid}
+figure img{width:100%;height:auto;display:block}
+figure.score img{width:92%;margin:0 auto}
+.track{text-transform:none}
+figure img{max-height:118mm;width:auto;max-width:100%;margin:0 auto}
+.newpage{break-before:page}

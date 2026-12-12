@@ -1,0 +1,5 @@
+var,golden_conventions
+7,21 stmt end round; 168 bar end round
+8,21 stmt end floor+1; 20 var end floor+1; 20 var end round; 168 bar end floor+1; 169 bar169 end floor+1; 169 bar169 end round
+12,21 stmt start floor+1; 21 stmt start round; 20 var start round; 168 bar start floor+1; 168 bar start round; 169 bar169 start round
+13,20 var start floor+1; 169 bar169 start floor+1

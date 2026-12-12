@@ -1,0 +1,9 @@
+var,unique_extremes
+1,notes min; onsets min
+2,span min
+3,min_ioi max; off8 min
+12,mean_pitch min; ped16 max; ped_onsets max
+15,poly min; parts min; span max; bits_per_event max
+16,mean_pitch max
+17,notes max; onsets max; min_ioi min; off8 max; trip max
+20,poly max; bits_per_event min

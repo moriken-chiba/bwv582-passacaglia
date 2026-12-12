@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "Beyond the Golden Section: A Computational Study of Thematic Transformation, Texture and Predictability in Bach's Passacaglia BWV 582"
+authors:
+  - family-names: Mori
+    given-names: Ken
+    affiliation: "Independent researcher, Chiba, Japan"
+version: "1.1"
+date-released: "2026-12-13"
+repository-code: "https://github.com/moriken-chiba/bwv582-passacaglia"
+license:
+  - MIT
+  - CC-BY-4.0
+abstract: "Code (MIT) and paper text, figures and derived data (CC BY 4.0) for the paper."
+keywords:
+  - Bach
+  - Passacaglia BWV 582
+  - golden section
+  - invertible counterpoint
+  - Bayesian model comparison
+  - information content
+  - computational musicology
+  - AI-generated research

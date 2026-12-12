@@ -1,0 +1,5 @@
+model,w_ltm,null,ending_bits,lowest_variation,runner_up,runner_up_bits,perm_ending_mean,share_le,p
+continuous lines,0.0,full,2.697,20,10,3.012,4.67,0.029,0.0295
+continuous lines,0.0,within blocks,2.697,20,10,3.012,4.1,0.189,0.1894
+continuous lines,0.5,full,2.763,20,10,2.931,4.79,0.02,0.0205
+continuous lines,0.5,within blocks,2.763,20,10,2.931,4.36,0.149,0.1494
