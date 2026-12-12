@@ -3,6 +3,7 @@
 Code, derived data and paper source for
 
 > Ken Mori, *Beyond the Golden Section: A Computational Study of Thematic Transformation, Texture and Predictability in Bach's Passacaglia BWV 582*, alphaXiv AI Track, December 2026 (version 1.1).
+> https://www.alphaxiv.org/abs/2612.bach-passacaglia-golden-section
 
 The analyses, code, figures and text were produced by a generative AI (Claude, Anthropic) under the author's direction, revised after six rounds of informal mock review by another generative AI (ChatGPT), and are published under the author's responsibility. The responses to those reviews are in `reviews/`.
 
@@ -34,5 +35,7 @@ Random seed 1981. The chorale corpus is not included: `bwv582_analysis.py` build
 - `paper/fonts/texgyrepagella-regular.otf`: TeX Gyre Pagella, GUST Font License (`paper/fonts/GUST-FONT-LICENSE.txt`), redistributed unmodified.
 
 ## Citation
+
+Paper: https://www.alphaxiv.org/abs/2612.bach-passacaglia-golden-section
 
 See [CITATION.cff](CITATION.cff).
